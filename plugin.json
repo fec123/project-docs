@@ -1,0 +1,17 @@
+{
+  "name": "project-docs",
+  "displayName": "Project Docs",
+  "version": "1.0.0",
+  "description": "Lightweight dual-track documentation system (Diataxis user docs + Architecture/Runbook engineering docs) with templates, brownfield migration playbook, and zero-dependency doc_audit.py — designed for zero-conflict coexistence with mattpocock-skills.",
+  "author": {
+    "name": "fec123",
+    "url": "https://github.com/fec123"
+  },
+  "repository": "https://github.com/fec123/project-docs",
+  "homepage": "https://github.com/fec123/project-docs",
+  "suggestedPrompts": [
+    "Audit this repository's documentation for broken links, drift, and layout issues",
+    "Migrate our existing project docs into the dual-track Diataxis + Architecture/Runbook layout",
+    "Update docs to stay in sync with my recent code and config changes"
+  ]
+}
